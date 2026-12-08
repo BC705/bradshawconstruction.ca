@@ -46,6 +46,9 @@ if (filterButtons.length && galleryCards.length) {
       });
     });
   });
+  const linkedCategory = window.location.hash.slice(1);
+  const linkedFilter = Array.from(filterButtons).find(button => button.dataset.filter === linkedCategory);
+  linkedFilter?.click();
 }
 
 const lightbox = document.getElementById('lightbox');
