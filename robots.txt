@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bradshawconstruction.ca/sitemap.xml
